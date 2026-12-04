@@ -15,7 +15,7 @@ The script requires a prepared country-level CSV. Required columns are defined i
 
 OLS models with an intercept examine absolute and relative score changes. Nested models use a common complete-case sample, the original country mapping, and minimum article counts of 5 and 60 in the two stages. Sensitivity models vary country mapping and article-count screening.
 
-The five Table S6 specifications are the two-predictor relative-change model and the four-predictor absolute-change models under the two mappings and two screening conditions. Outputs include OLS and HC3 p-values, model diagnostics, country influence statistics, leave-one-country-out estimates, and Japan-exclusion comparisons. The regressions are exploratory and do not establish causality.
+Table S6 reports eight nested models and three additional sample-sensitivity comparisons. Outputs include OLS and HC3 p-values, model diagnostics, country influence statistics, leave-one-country-out estimates, and Japan-exclusion comparisons. The regressions are exploratory and do not establish causality.
 
 ## Data availability
 
