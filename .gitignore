@@ -1,6 +1,4 @@
-# Keep empirical inputs and generated outputs out of version control.
 *.csv
-!country_input_template.csv
 diagnostics/
 __pycache__/
 .venv/
