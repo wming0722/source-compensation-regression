@@ -2,7 +2,7 @@
 
 Code for Supplementary Table S6, with two accompanying datasets:
 
-- [Figure 3 media discourse data](data/figure3_media_discourse.xlsx)
+- [Figure 3 media discourse data](data/figure3_media_discourse.csv)
 - [Country source compensation rates (%)](data/country_source_compensation.csv)
 
 ```sh
