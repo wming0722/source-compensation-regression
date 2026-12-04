@@ -19,4 +19,7 @@ Table S6 reports eight nested models and three additional sample-sensitivity com
 
 ## Data availability
 
-This repository provides analysis code only. Reproducing the reported numerical estimates requires the prepared study input, which is not publicly distributed here. Raw commercial data and study-derived outputs are not included.
+- `data/figure3_media_discourse.xlsx` contains stage-level article counts and media discourse scores for the 24 countries and regions plotted in Figure 3. The country coverage differs from the regression input.
+- `data/country_source_compensation.csv` reports country-level source compensation rates in percent from the audited historical-baseline analysis. It contains 33 entries, of which 32 have a defined rate. A blank rate is undefined or unavailable.
+
+The Table S6 script requires a prepared country-level input with additional covariates and sample flags. The two datasets here do not constitute that complete input. Raw commercial maritime records and full article texts are not included.
